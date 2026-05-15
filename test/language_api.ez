@@ -1,0 +1,10 @@
+PrintLine("=== Language API Test ===");
+
+// 注册一个新 Language
+language_register("MyLang");
+PrintLine("Language registered.");
+
+// 列出所有 Language
+language_list();
+
+PrintLine("=== Done ===");

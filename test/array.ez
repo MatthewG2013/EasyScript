@@ -1,0 +1,7 @@
+auto arr = [10, 20, 30];
+PrintLine(arr[0]);
+PrintLine(arr[1]);
+PrintLine(arr[2]);
+
+arr[0] = 100;
+PrintLine(arr[0]);

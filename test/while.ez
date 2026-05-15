@@ -1,0 +1,5 @@
+auto i = 0;
+while (i < 5) {
+    PrintLine(i);
+    i = i + 1;
+}

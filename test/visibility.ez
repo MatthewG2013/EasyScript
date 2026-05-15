@@ -1,0 +1,14 @@
+class Person {
+public:
+    int age;
+    function getAge() -> int {
+        return age;
+    }
+private:
+    int ssn;
+}
+
+auto p = new Person();
+p.age = 30;
+PrintLine(p.age);
+PrintLine(p.getAge());

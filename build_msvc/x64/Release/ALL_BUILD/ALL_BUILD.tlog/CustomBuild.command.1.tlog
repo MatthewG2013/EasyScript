@@ -1,0 +1,10 @@
+^D:\EASYSCRIPT\CPP\EASYSCRIPT\CMAKELISTS.TXT
+setlocal
+E:\msys64\mingw64\bin\cmake.exe -SD:/EasyScript/Cpp/EasyScript -BD:/EasyScript/Cpp/EasyScript/build_msvc --check-stamp-file D:/EasyScript/Cpp/EasyScript/build_msvc/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

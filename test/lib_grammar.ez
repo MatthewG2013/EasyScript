@@ -1,0 +1,5 @@
+grammar ImportedLang {
+    tree Main {
+        item Hello matches "hello" { }
+    }
+}

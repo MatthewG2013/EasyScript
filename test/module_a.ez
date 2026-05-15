@@ -1,0 +1,5 @@
+namespace moda {
+    class Foo {
+        int value;
+    }
+}

@@ -1,0 +1,15 @@
+PrintLine("=== Comptime Test ===");
+
+// 编译期注册 Language
+language_register("MyLang");
+PrintLine("Language registered.");
+
+// 编译期注册 Handler
+handler_register("my_custom_handler");
+PrintLine("Handler registered.");
+
+// 运行时直接使用
+auto x = 42;
+PrintLine(x);
+
+PrintLine("=== Done ===");

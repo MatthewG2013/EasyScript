@@ -1,0 +1,10 @@
+class Point {
+    int x;
+    int y;
+}
+
+auto p = new Point();
+p.x = 10;
+p.y = 20;
+PrintLine(p.x);
+PrintLine(p.y);

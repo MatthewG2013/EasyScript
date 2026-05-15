@@ -1,0 +1,21 @@
+PrintLine("=== Grammar v2 Test ===");
+
+// 定义计算器语法
+grammar CalcLang {
+    tree Primary {
+        item Number matches <int> { }
+        item ParenExpr matches "(" AddExpr ")" { }
+    }
+    tree Binary {
+        item MulExpr matches Number "*" Number { }
+        item AddExpr matches Number "+" Number { }
+    }
+}
+
+// 编译期：用 CalcLang 解析
+export CalcLang {
+    3 + 4
+}
+PrintLine("Export block executed.");
+
+PrintLine("=== Done ===");

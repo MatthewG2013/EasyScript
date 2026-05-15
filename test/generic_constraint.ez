@@ -1,0 +1,11 @@
+class Animal {
+    str name;
+}
+
+class Dog extends Animal { }
+
+class Cage<T extends Animal> {
+    T occupant;
+}
+
+auto c = new Cage<Dog>();

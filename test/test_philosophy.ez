@@ -1,0 +1,36 @@
+###
+package: com.demo.philosophy
+author: EasyScript Architect
+###
+
+import * from std.io;
+
+// 1) 类型推断是你的核心交互范式
+auto meaning = 42;
+auto pi = 3.14;
+auto greeting = "Hello from EasyScript v3";
+
+// 2) 类与继承在 Prepare 阶段即建立全局符号契约
+class Animal {
+    function void speak();
+}
+
+class Dog extends Animal {
+    function void speak() {
+        PrintLine("汪汪!");
+    }
+}
+
+// 3) Grammar 占位——展示元编程入口
+// （规则体在编译时由 get_grammar() 注册，这里仅做声明）
+grammar Demo {
+    // 由编译器 Prepare 阶段提取
+}
+
+// 4) 主逻辑：用解释器直接跑
+auto dog = new Dog();
+PrintLine("Meaning: " + meaning);
+PrintLine("Pi: " + pi);
+PrintLine(greeting);
+dog.speak();
+PrintLine("EasyScript 核心哲学演示完成。");

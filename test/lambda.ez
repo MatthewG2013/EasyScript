@@ -1,0 +1,7 @@
+auto add = function(int a, int b) {
+    return a + b;
+};
+PrintLine(add(3, 4));
+
+auto mul = (x, y) => x * y;
+PrintLine(mul(5, 6));

@@ -1,0 +1,12 @@
+###
+package: hello
+author: Test
+###
+
+import * from std.io;
+
+auto x = 42;
+auto y = 3.14;
+auto name = "EasyScript";
+
+PrintLine("Hello, EasyScript v3!");

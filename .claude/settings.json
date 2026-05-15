@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tasklist)",
+      "Read(//e/msys64/var/log/**)",
+      "Read(//e/msys64/etc/pacman.d/**)",
+      "Bash(cp /e/msys64/etc/pacman.d/mirrorlist.mingw64 /e/msys64/etc/pacman.d/mirrorlist.mingw64.bak)",
+      "Bash(cat)",
+      "Bash(llvm-config --libs core)",
+      "Bash(llvm-config --libs core target x86codegen x86desc x86info support mc passes object bitwriter)",
+      "Bash(llvm-config --components)",
+      "Read(//e/msys64/mingw64/lib/**)",
+      "Bash(llvm-config --link-shared)",
+      "Bash(cmake .. -DCMAKE_BUILD_TYPE=Release)"
+    ]
+  }
+}

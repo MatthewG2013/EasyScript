@@ -1,0 +1,6 @@
+// EasyScript Module
+
+namespace calc {
+    function add(int a, int b) -> int;
+    function mul(int a, int b) -> int;
+}

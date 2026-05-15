@@ -1,0 +1,16 @@
+###
+package: com.demo.calc
+author: EasyScript Architect
+###
+
+import * from std.io;
+
+grammar Calc {
+    expr = term ("+" term | "-" term)*;
+    term = factor ("*" factor | "/" factor)*;
+    factor = <int> | "(" expr ")";
+}
+
+auto result = match_grammar("Calc", "3+4*2");
+Print("Result: ");
+PrintLine(result);

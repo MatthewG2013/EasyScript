@@ -1,0 +1,10 @@
+class Point {
+    int x;
+    function getX() -> int {
+        return x;
+    }
+}
+
+auto p = new Point();
+p.x = 5;
+PrintLine(p.getX());

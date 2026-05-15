@@ -1,0 +1,7 @@
+class Box<T> {
+    T value;
+}
+
+auto b = new Box<int>();
+b.value = 42;
+PrintLine(b.value);

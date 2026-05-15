@@ -1,0 +1,19 @@
+class Calculator {
+    int value;
+    function setValue(int v) {
+        value = v;
+    }
+    function getValue() -> int {
+        return value;
+    }
+    function add(int n) {
+        value = value + n;
+    }
+}
+
+auto calc = new Calculator();
+calc.setValue(10);
+PrintLine(calc.getValue());
+
+calc.add(5);
+PrintLine(calc.getValue());

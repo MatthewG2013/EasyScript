@@ -1,0 +1,7 @@
+import circle_a;
+
+namespace circleb {
+    class Beta {
+        circlea::Alpha alpha;
+    }
+}

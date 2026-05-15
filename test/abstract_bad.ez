@@ -1,0 +1,12 @@
+abstract class Animal {
+    function speak();
+    function move();
+}
+
+// 具体类未覆写 move() — 应报错
+class Dog extends Animal {
+    function speak() {
+    }
+}
+
+auto d = new Dog();

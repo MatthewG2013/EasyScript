@@ -1,0 +1,6 @@
+auto a = 10;
+auto b = 20;
+auto c = a + b;
+PrintLine(c);
+auto d = a + b * 3;
+PrintLine(d);

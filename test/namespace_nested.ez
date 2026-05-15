@@ -1,0 +1,10 @@
+namespace outer {
+    namespace inner {
+        class Data {
+            int value;
+        }
+    }
+}
+auto d = new outer::inner::Data();
+d.value = 42;
+PrintLine(d.value);

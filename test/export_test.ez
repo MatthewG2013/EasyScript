@@ -1,0 +1,19 @@
+PrintLine("=== Export Test ===");
+
+// 在 EasyScript 自己的 Language 里执行（自引用）
+export EasyScript {
+    auto x = 42;
+    Print("Inside export: ");
+    PrintLine(x);
+}
+
+PrintLine("Back to normal.");
+
+// 验证 comptime 注册的 Language 也可 export
+language_register("MyExportLang");
+
+export MyExportLang {
+    PrintLine("Inside MyExportLang export block.");
+}
+
+PrintLine("=== Done ===");

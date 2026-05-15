@@ -1,0 +1,6 @@
+grammar SimpleExpr {
+    number = <int>;
+    add_expr = number "+" number;
+}
+
+PrintLine("Grammar defined");

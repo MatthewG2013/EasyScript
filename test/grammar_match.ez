@@ -1,0 +1,12 @@
+grammar SimpleExpr {
+    number = <int>;
+    add_expr = number "+" number;
+}
+
+PrintLine("Grammar defined");
+
+auto r1 = match_grammar("SimpleExpr", "42+7");
+Print("Match 42+7: "); PrintLine(r1);
+
+auto r2 = match_grammar("SimpleExpr", "hello");
+Print("Match hello: "); PrintLine(r2);

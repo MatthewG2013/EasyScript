@@ -1,0 +1,409 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{2F752EEC-A25C-3B55-8412-4B033093E31A}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>easyscript</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\EasyScript\Cpp\EasyScript\build_msvc\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">easyscript.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">easyscript</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\EasyScript\Cpp\EasyScript\build_msvc\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">easyscript.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">easyscript</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\EasyScript\Cpp\EasyScript\build_msvc\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">easyscript.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">easyscript</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\EasyScript\Cpp\EasyScript\build_msvc\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">easyscript.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">easyscript</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\EasyScript\Cpp\EasyScript\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\EasyScript\Cpp\EasyScript\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\EasyScript\Cpp\EasyScript\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/EasyScript/Cpp/EasyScript/build_msvc/Debug/easyscript.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/EasyScript/Cpp/EasyScript/build_msvc/Debug/easyscript.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\EasyScript\Cpp\EasyScript\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\EasyScript\Cpp\EasyScript\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\EasyScript\Cpp\EasyScript\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/EasyScript/Cpp/EasyScript/build_msvc/Release/easyscript.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/EasyScript/Cpp/EasyScript/build_msvc/Release/easyscript.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\EasyScript\Cpp\EasyScript\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\EasyScript\Cpp\EasyScript\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\EasyScript\Cpp\EasyScript\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/EasyScript/Cpp/EasyScript/build_msvc/MinSizeRel/easyscript.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/EasyScript/Cpp/EasyScript/build_msvc/MinSizeRel/easyscript.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\EasyScript\Cpp\EasyScript\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpplatest</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\EasyScript\Cpp\EasyScript\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\EasyScript\Cpp\EasyScript\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/EasyScript/Cpp/EasyScript/build_msvc/RelWithDebInfo/easyscript.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/EasyScript/Cpp/EasyScript/build_msvc/RelWithDebInfo/easyscript.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\EasyScript\Cpp\EasyScript\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/EasyScript/Cpp/EasyScript/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+E:\msys64\mingw64\bin\cmake.exe -SD:/EasyScript/Cpp/EasyScript -BD:/EasyScript/Cpp/EasyScript/build_msvc --check-stamp-file D:/EasyScript/Cpp/EasyScript/build_msvc/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\EasyScript\Cpp\EasyScript\build_msvc\CMakeFiles\4.3.2\CMakeCXXCompiler.cmake;D:\EasyScript\Cpp\EasyScript\build_msvc\CMakeFiles\4.3.2\CMakeRCCompiler.cmake;D:\EasyScript\Cpp\EasyScript\build_msvc\CMakeFiles\4.3.2\CMakeSystem.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeCXXInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeCommonLanguageInclude.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeGenericSystem.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeInitializeConfigs.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeLanguageInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeRCInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeSystemSpecificInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeSystemSpecificInitialize.cmake;E:\msys64\mingw64\share\cmake\Modules\Compiler\CMakeCommonCompilerMacros.cmake;E:\msys64\mingw64\share\cmake\Modules\Compiler\MSVC-CXX.cmake;E:\msys64\mingw64\share\cmake\Modules\Compiler\MSVC.cmake;E:\msys64\mingw64\share\cmake\Modules\Internal\CMakeCXXLinkerInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\Internal\CMakeCommonLinkerInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\Linker\MSVC-CXX.cmake;E:\msys64\mingw64\share\cmake\Modules\Linker\MSVC.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Linker\Windows-MSVC.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Windows-Initialize.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Windows-MSVC-CXX.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Windows-MSVC.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Windows.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\EasyScript\Cpp\EasyScript\build_msvc\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/EasyScript/Cpp/EasyScript/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+E:\msys64\mingw64\bin\cmake.exe -SD:/EasyScript/Cpp/EasyScript -BD:/EasyScript/Cpp/EasyScript/build_msvc --check-stamp-file D:/EasyScript/Cpp/EasyScript/build_msvc/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\EasyScript\Cpp\EasyScript\build_msvc\CMakeFiles\4.3.2\CMakeCXXCompiler.cmake;D:\EasyScript\Cpp\EasyScript\build_msvc\CMakeFiles\4.3.2\CMakeRCCompiler.cmake;D:\EasyScript\Cpp\EasyScript\build_msvc\CMakeFiles\4.3.2\CMakeSystem.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeCXXInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeCommonLanguageInclude.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeGenericSystem.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeInitializeConfigs.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeLanguageInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeRCInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeSystemSpecificInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeSystemSpecificInitialize.cmake;E:\msys64\mingw64\share\cmake\Modules\Compiler\CMakeCommonCompilerMacros.cmake;E:\msys64\mingw64\share\cmake\Modules\Compiler\MSVC-CXX.cmake;E:\msys64\mingw64\share\cmake\Modules\Compiler\MSVC.cmake;E:\msys64\mingw64\share\cmake\Modules\Internal\CMakeCXXLinkerInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\Internal\CMakeCommonLinkerInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\Linker\MSVC-CXX.cmake;E:\msys64\mingw64\share\cmake\Modules\Linker\MSVC.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Linker\Windows-MSVC.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Windows-Initialize.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Windows-MSVC-CXX.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Windows-MSVC.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Windows.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\EasyScript\Cpp\EasyScript\build_msvc\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/EasyScript/Cpp/EasyScript/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+E:\msys64\mingw64\bin\cmake.exe -SD:/EasyScript/Cpp/EasyScript -BD:/EasyScript/Cpp/EasyScript/build_msvc --check-stamp-file D:/EasyScript/Cpp/EasyScript/build_msvc/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\EasyScript\Cpp\EasyScript\build_msvc\CMakeFiles\4.3.2\CMakeCXXCompiler.cmake;D:\EasyScript\Cpp\EasyScript\build_msvc\CMakeFiles\4.3.2\CMakeRCCompiler.cmake;D:\EasyScript\Cpp\EasyScript\build_msvc\CMakeFiles\4.3.2\CMakeSystem.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeCXXInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeCommonLanguageInclude.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeGenericSystem.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeInitializeConfigs.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeLanguageInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeRCInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeSystemSpecificInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeSystemSpecificInitialize.cmake;E:\msys64\mingw64\share\cmake\Modules\Compiler\CMakeCommonCompilerMacros.cmake;E:\msys64\mingw64\share\cmake\Modules\Compiler\MSVC-CXX.cmake;E:\msys64\mingw64\share\cmake\Modules\Compiler\MSVC.cmake;E:\msys64\mingw64\share\cmake\Modules\Internal\CMakeCXXLinkerInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\Internal\CMakeCommonLinkerInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\Linker\MSVC-CXX.cmake;E:\msys64\mingw64\share\cmake\Modules\Linker\MSVC.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Linker\Windows-MSVC.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Windows-Initialize.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Windows-MSVC-CXX.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Windows-MSVC.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Windows.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\EasyScript\Cpp\EasyScript\build_msvc\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/EasyScript/Cpp/EasyScript/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+E:\msys64\mingw64\bin\cmake.exe -SD:/EasyScript/Cpp/EasyScript -BD:/EasyScript/Cpp/EasyScript/build_msvc --check-stamp-file D:/EasyScript/Cpp/EasyScript/build_msvc/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\EasyScript\Cpp\EasyScript\build_msvc\CMakeFiles\4.3.2\CMakeCXXCompiler.cmake;D:\EasyScript\Cpp\EasyScript\build_msvc\CMakeFiles\4.3.2\CMakeRCCompiler.cmake;D:\EasyScript\Cpp\EasyScript\build_msvc\CMakeFiles\4.3.2\CMakeSystem.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeCXXInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeCommonLanguageInclude.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeGenericSystem.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeInitializeConfigs.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeLanguageInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeRCInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeSystemSpecificInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\CMakeSystemSpecificInitialize.cmake;E:\msys64\mingw64\share\cmake\Modules\Compiler\CMakeCommonCompilerMacros.cmake;E:\msys64\mingw64\share\cmake\Modules\Compiler\MSVC-CXX.cmake;E:\msys64\mingw64\share\cmake\Modules\Compiler\MSVC.cmake;E:\msys64\mingw64\share\cmake\Modules\Internal\CMakeCXXLinkerInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\Internal\CMakeCommonLinkerInformation.cmake;E:\msys64\mingw64\share\cmake\Modules\Linker\MSVC-CXX.cmake;E:\msys64\mingw64\share\cmake\Modules\Linker\MSVC.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Linker\Windows-MSVC.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Windows-Initialize.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Windows-MSVC-CXX.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Windows-MSVC.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\Windows.cmake;E:\msys64\mingw64\share\cmake\Modules\Platform\WindowsPaths.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\EasyScript\Cpp\EasyScript\build_msvc\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\main.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\Core.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\Filter.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\Type.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\IRCommand.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\Item.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\Tree.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\Language.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\SymbolTable.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\TypeInference.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\SourceMerger.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\PrepareCommand.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\PreparePhase.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\BuiltinTrees.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\ParsePhase.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\CompilerContext.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\GrammarItem.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\ModuleFile.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\Interpreter.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\LLVMCompiler.cpp" />
+    <ClCompile Include="D:\EasyScript\Cpp\EasyScript\src\LLVMRuntime.cpp" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\EasyScript\Cpp\EasyScript\build_msvc\ZERO_CHECK.vcxproj">
+      <Project>{EA5B5C91-B9FF-3B35-9681-630FDA074931}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

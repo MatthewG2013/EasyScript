@@ -1,0 +1,15 @@
+class Person {
+    int _age;
+    property int age {
+        get {
+            return _age;
+        }
+        set {
+            _age = value;
+        }
+    }
+}
+
+auto p = new Person();
+p.age = 30;
+PrintLine(p.age);

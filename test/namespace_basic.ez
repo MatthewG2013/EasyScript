@@ -1,0 +1,10 @@
+namespace math {
+    class Vec2 {
+        int x;
+        int y;
+    }
+}
+auto v = new math::Vec2();
+v.x = 10;
+v.y = 20;
+PrintLine(v.x + v.y);

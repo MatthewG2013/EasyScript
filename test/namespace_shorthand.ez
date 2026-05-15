@@ -1,0 +1,8 @@
+namespace foo::bar {
+    class Baz {
+        int count;
+    }
+}
+auto b = new foo::bar::Baz();
+b.count = 7;
+PrintLine(b.count);

@@ -1,0 +1,11 @@
+namespace math {
+    class Vec2 {
+        int x;
+        int y;
+    }
+    class Vec3 {
+        int x;
+        int y;
+        int z;
+    }
+}

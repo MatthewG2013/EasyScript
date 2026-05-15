@@ -1,0 +1,3 @@
+auto name = "World";
+auto age = 2026;
+PrintLine("Hello, ${name}! The year is ${age}.");

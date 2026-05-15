@@ -1,0 +1,16 @@
+abstract class Shape {
+    int id;
+    function int area();
+}
+
+class Circle extends Shape {
+    int radius;
+    function int area() {
+        return radius;
+    }
+}
+
+// auto s = new Shape(); // 应编译失败
+auto c = new Circle();
+c.radius = 5;
+PrintLine(c.area());

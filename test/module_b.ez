@@ -1,0 +1,7 @@
+import module_a;
+
+namespace modb {
+    class Bar {
+        moda::Foo foo;
+    }
+}

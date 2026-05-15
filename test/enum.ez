@@ -1,0 +1,12 @@
+enum Color { Red, Green, Blue }
+
+// 前缀变量访问
+auto c = Color_Red;
+PrintLine(c);
+
+// 点号访问
+auto g = Color.Green;
+PrintLine(g);
+
+auto b = Color.Blue;
+PrintLine(b);

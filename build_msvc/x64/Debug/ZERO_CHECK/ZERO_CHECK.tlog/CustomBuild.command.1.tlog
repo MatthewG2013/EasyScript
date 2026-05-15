@@ -1,0 +1,10 @@
+^D:\EASYSCRIPT\CPP\EASYSCRIPT\BUILD_MSVC\CMAKEFILES\22E1A81F8ED5C5B62AC23D73D34A21C2\GENERATE.STAMP.RULE
+setlocal
+E:\msys64\mingw64\bin\cmake.exe -SD:/EasyScript/Cpp/EasyScript -BD:/EasyScript/Cpp/EasyScript/build_msvc --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/EasyScript/Cpp/EasyScript/build_msvc/EasyScript.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

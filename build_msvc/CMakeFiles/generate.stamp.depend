@@ -1,0 +1,27 @@
+# CMake generation dependency list for this directory.
+D:/EasyScript/Cpp/EasyScript/CMakeLists.txt
+D:/EasyScript/Cpp/EasyScript/build_msvc/CMakeFiles/4.3.2/CMakeCXXCompiler.cmake
+D:/EasyScript/Cpp/EasyScript/build_msvc/CMakeFiles/4.3.2/CMakeRCCompiler.cmake
+D:/EasyScript/Cpp/EasyScript/build_msvc/CMakeFiles/4.3.2/CMakeSystem.cmake
+E:/msys64/mingw64/share/cmake/Modules/CMakeCXXInformation.cmake
+E:/msys64/mingw64/share/cmake/Modules/CMakeCommonLanguageInclude.cmake
+E:/msys64/mingw64/share/cmake/Modules/CMakeGenericSystem.cmake
+E:/msys64/mingw64/share/cmake/Modules/CMakeInitializeConfigs.cmake
+E:/msys64/mingw64/share/cmake/Modules/CMakeLanguageInformation.cmake
+E:/msys64/mingw64/share/cmake/Modules/CMakeRCInformation.cmake
+E:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInformation.cmake
+E:/msys64/mingw64/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake
+E:/msys64/mingw64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake
+E:/msys64/mingw64/share/cmake/Modules/Compiler/MSVC-CXX.cmake
+E:/msys64/mingw64/share/cmake/Modules/Compiler/MSVC.cmake
+E:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake
+E:/msys64/mingw64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake
+E:/msys64/mingw64/share/cmake/Modules/Linker/MSVC-CXX.cmake
+E:/msys64/mingw64/share/cmake/Modules/Linker/MSVC.cmake
+E:/msys64/mingw64/share/cmake/Modules/Platform/Linker/Windows-MSVC-CXX.cmake
+E:/msys64/mingw64/share/cmake/Modules/Platform/Linker/Windows-MSVC.cmake
+E:/msys64/mingw64/share/cmake/Modules/Platform/Windows-Initialize.cmake
+E:/msys64/mingw64/share/cmake/Modules/Platform/Windows-MSVC-CXX.cmake
+E:/msys64/mingw64/share/cmake/Modules/Platform/Windows-MSVC.cmake
+E:/msys64/mingw64/share/cmake/Modules/Platform/Windows.cmake
+E:/msys64/mingw64/share/cmake/Modules/Platform/WindowsPaths.cmake

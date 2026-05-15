@@ -1,0 +1,19 @@
+extern {
+    sin(x: double): double;
+    cos(x: double): double;
+    sqrt(x: double): double;
+    pow(x: double, y: double): double;
+    fabs(x: double): double;
+    abs(x: int): int;
+    ceil(x: double): double;
+    floor(x: double): double;
+}
+
+PrintLine(sqrt(16.0));
+PrintLine(pow(2.0, 3.0));
+PrintLine(fabs(-3.14));
+PrintLine(sin(3.14159));
+PrintLine(cos(0.0));
+PrintLine(ceil(3.14));
+PrintLine(floor(3.14));
+PrintLine(abs(-42));

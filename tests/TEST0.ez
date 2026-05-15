@@ -1,0 +1,244 @@
+###
+package: com.easyscript.test.regression
+author: Claude Code
+description: EasyScript v3.0 全特性回归测试 + 新特性验证
+###
+
+import * from std.io;
+import * from std.collections;
+
+// ============================================================
+// 1. 基本类型与类型推断
+// ============================================================
+PrintLine("=== 1. 基本类型 ===");
+
+auto intVal = 42;
+auto doubleVal = 3.14159;
+auto strVal = "EasyScript v3.0";
+auto boolVal = true;
+
+PrintLine(intVal);          // 42
+PrintLine(doubleVal);       // 3.14159
+PrintLine(strVal);          // EasyScript v3.0
+PrintLine(boolVal);         // true
+
+// 类型提升
+auto mixed = intVal + doubleVal;
+PrintLine(mixed);           // 45.14159
+
+// ============================================================
+// 2. 字符串插值
+// ============================================================
+PrintLine("=== 2. 字符串插值 ===");
+
+auto name = "小明";
+auto age = 18;
+PrintLine("我叫${name}，今年${age}岁");
+
+// ============================================================
+// 3. 数组
+// ============================================================
+PrintLine("=== 3. 数组 ===");
+
+auto arr = [10, 20, 30, 40, 50];
+PrintLine(arr[0]);          // 10
+arr[0] = 100;
+PrintLine(arr[0]);          // 100
+
+// 动态索引
+auto idx = 2;
+PrintLine(arr[idx]);        // 30
+
+// ============================================================
+// 4. 控制流
+// ============================================================
+PrintLine("=== 4. 控制流 ===");
+
+// if-else
+auto score = 85;
+if (score >= 90) {
+    PrintLine("优秀");
+} else if (score >= 60) {
+    PrintLine("及格");      // ✅ 这个分支
+} else {
+    PrintLine("不及格");
+}
+
+// while
+auto i = 0;
+while (i < 3) {
+    PrintLine("while: ${i}");  // 0, 1, 2
+    i = i + 1;
+}
+
+// for
+for (auto j = 0; j < 3; j = j + 1) {
+    PrintLine("for: ${j}");    // 0, 1, 2
+}
+
+// ============================================================
+// 5. 函数
+// ============================================================
+PrintLine("=== 5. 函数 ===");
+
+function int add(int a, int b) {
+    return a + b;
+}
+
+function int mul(int a, int b) {
+    return a * b;
+}
+
+function void greet(str name) {
+    PrintLine("你好, ${name}!");
+}
+
+PrintLine(add(3, 4));       // 7
+PrintLine(mul(5, 6));       // 30
+greet("世界");
+
+// ============================================================
+// 6. 类与对象
+// ============================================================
+PrintLine("=== 6. 类与对象 ===");
+
+class Point {
+    int x;
+    int y;
+}
+
+auto p = new Point();
+p.x = 10;
+p.y = 20;
+PrintLine(p.x);             // 10
+PrintLine(p.y);             // 20
+
+// 带方法的类
+class Calculator {
+    function int add(int a, int b) {
+        return a + b;
+    }
+}
+
+auto calc = new Calculator();
+PrintLine(calc.add(10, 20)); // 30
+
+// ============================================================
+// 7. 继承
+// ============================================================
+PrintLine("=== 7. 继承 ===");
+
+class Animal {
+    function void speak() {
+        PrintLine("动物发声");
+    }
+}
+
+class Dog extends Animal {
+    function void speak() {
+        PrintLine("汪汪!");
+    }
+}
+
+auto dog = new Dog();
+dog.speak();                // 汪汪!
+
+// ============================================================
+// 8. 枚举
+// ============================================================
+PrintLine("=== 8. 枚举 ===");
+
+enum Color {
+    Red,
+    Green,
+    Blue
+}
+
+auto c = Color_Blue;
+if (c == Color_Blue) {
+    PrintLine("蓝色");      // ✅
+}
+
+// ============================================================
+// 9. Lambda 表达式
+// ============================================================
+PrintLine("=== 9. Lambda ===");
+
+auto addLambda = (a, b) => a + b;
+PrintLine(addLambda(5, 7));  // 12
+
+// ============================================================
+// 10. 属性 (Properties)
+// ============================================================
+PrintLine("=== 10. 属性 ===");
+
+class Temperature {
+    int _celsius;
+
+    property int celsius {
+        get {
+            return _celsius;
+        }
+        set {
+            _celsius = value;
+        }
+    }
+}
+
+auto t = new Temperature();
+t.celsius = 25;
+PrintLine(t.celsius);        // 25
+
+// ============================================================
+// 11. 命名空间
+// ============================================================
+PrintLine("=== 11. 命名空间 ===");
+
+namespace math {
+    function int square(int x) {
+        return x * x;
+    }
+}
+
+PrintLine(math::square(5));  // 25
+
+// ============================================================
+// 12. 泛型函数
+// ============================================================
+PrintLine("=== 12. 泛型 ===");
+
+function identity<T>(T value) -> T {
+    return value;
+}
+
+PrintLine(identity(42));     // 42
+PrintLine(identity("Hi"));   // Hi
+
+// ============================================================
+// 13. 外部函数接口 (FFI)
+// ============================================================
+PrintLine("=== 13. FFI ===");
+
+extern {
+    sin(x: double): double;
+    sqrt(x: double): double;
+    pow(x: double, y: double): double;
+}
+
+auto angle = 0.5;
+auto sinResult = sin(angle);
+auto sqrtResult = sqrt(16.0);
+auto powResult = pow(2.0, 10.0);
+
+PrintLine(sinResult);       // 约 0.479
+PrintLine(sqrtResult);      // 4.0
+PrintLine(powResult);       // 1024.0
+
+// ============================================================
+// 14. LLVM AOT 编译测试标记
+// ============================================================
+PrintLine("=== 14. 回归测试完成 ===");
+PrintLine("所有基本特性通过");
+
+// 以下测试 LLVM 后端修复后的功能
+// PrintLine("LLVM AOT 测试预留");

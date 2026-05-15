@@ -1,0 +1,11 @@
+// Handler API 测试
+PrintLine("=== Handler API Test ===");
+
+// 注册一个自定义 Handler
+register_handler("my_handler");
+PrintLine("Handler registered.");
+
+// 列出所有已注册 Handler
+list_handlers();
+
+PrintLine("=== Done ===");

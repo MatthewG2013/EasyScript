@@ -1,0 +1,13 @@
+// EasyScript Module
+
+namespace math {
+    class Vec3 {
+        int z;
+        int y;
+        int x;
+    }
+    class Vec2 {
+        int y;
+        int x;
+    }
+}

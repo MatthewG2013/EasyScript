@@ -1,0 +1,6 @@
+function identity<T>(T value) -> T {
+    return value;
+}
+
+auto i = identity(42);
+PrintLine(i);

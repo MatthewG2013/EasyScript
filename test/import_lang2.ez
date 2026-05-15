@@ -1,0 +1,9 @@
+PrintLine("=== Import + Export Test ===");
+
+import lang from "d:/EasyScript/Cpp/EasyScript/test/lib_grammar.ez";
+
+export ImportedLang {
+    hello
+}
+
+PrintLine("=== Done ===");
